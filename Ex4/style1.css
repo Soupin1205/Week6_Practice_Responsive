@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.small, .big{
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 26px;
+    color: white;
+}
+.small{
+    background-color: red;
+    display: none;
+}
+.big{
+    background-color: green;
+}
+@media only screen and (max-width: 600px){
+    .big{
+        display: none;
+    }
+    .small{
+        display: inline-block;
+    }
+}
+@media only screen and (min-width: 600px){
+    .big{
+        display: inline-block;
+    }
+    .small{
+        display: none;
+    }
+}
